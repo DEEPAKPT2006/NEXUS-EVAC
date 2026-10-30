@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #F0F7FF;
+    color: #0F172A;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code, kbd, samp, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  }
+}
+
+/* Custom pristine sky blue & white scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F0F7FF;
+}
+::-webkit-scrollbar-thumb {
+  background: #7DD3FC;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0284C7;
+}
+
+/* Refined sky blue & white shadow utilities */
+.shadow-warm,
+.shadow-sky {
+  box-shadow: 0 4px 20px -2px rgba(2, 132, 199, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+}
+
+.shadow-warm-lg,
+.shadow-sky-lg {
+  box-shadow: 0 10px 30px -4px rgba(2, 132, 199, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.05);
+}
+
+/* Patent Blueprint Mode specific overrides */
+.blueprint-mode {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+  --tw-border-opacity: 1;
+  border-color: #0F172A !important;
+}
+
+.blueprint-mode .bg-eoc-darkest,
+.blueprint-mode .bg-eoc-dark,
+.blueprint-mode .bg-eoc-card {
+  background-color: #F8FAFC !important;
+  color: #0F172A !important;
+  border-color: #0F172A !important;
+}
+
+.blueprint-mode .text-slate-100,
+.blueprint-mode .text-slate-200,
+.blueprint-mode .text-slate-300,
+.blueprint-mode .text-slate-400 {
+  color: #0F172A !important;
+}
+
+.blueprint-mode .border-eoc-border,
+.blueprint-mode .border-slate-800,
+.blueprint-mode .border-slate-700 {
+  border-color: #0F172A !important;
+}
+
